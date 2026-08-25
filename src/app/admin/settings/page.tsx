@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { Save, Upload, Globe2, CreditCard, Truck, CheckCircle2 } from 'lucide-react';
-import { AdminLayout } from '../page';
+import AdminLayout from '../../../components/admin/AdminLayout';
 import { brand } from '../../../lib-brand';
 export default function AdminSettings(){
  const [saved,setSaved]=useState(false); const [toggles,setToggles]=useState({cod:true,guest:true,inventory:true}); const [form,setForm]=useState({name:brand.name,short:brand.shortName,descriptor:brand.descriptor,email:brand.supportEmail,phone:brand.phone,shipping:String(brand.freeShippingThreshold)}); const [logo,setLogo]=useState('/images/fallback-fashion.svg'); const ref=useRef<HTMLInputElement>(null);

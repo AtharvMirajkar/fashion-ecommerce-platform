@@ -2,7 +2,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Plus, Search, MoreHorizontal, SlidersHorizontal, X, Upload, Trash2, Pencil, Eye, CheckCircle2 } from 'lucide-react';
 import { products as initialProducts, money, Product } from '../../../lib-products';
-import { AdminLayout, AdminViewToggle } from '../page';
+import AdminLayout from '../../../components/admin/AdminLayout';
+import AdminViewToggle from '../../../components/admin/AdminViewToggle';
 import { SafeImage } from '../../components';
 
 const emptyProduct: Product = {

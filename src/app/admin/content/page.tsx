@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { ImagePlus, Save, Eye, GripVertical, ExternalLink } from 'lucide-react';
 import Link from 'next/link';
-import { AdminLayout } from '../page';
+import AdminLayout from '../../../components/admin/AdminLayout';
 import { brand } from '../../../lib-brand';
 
 const defaults={eyebrow:'NEW COLLECTION',heading:'Elevate Your Everyday Style',description:'Premium Indian fashion for every occasion. Made for comfort, designed with intention.',primary:'SHOP WOMEN',secondary:'SHOP MEN',campaign:'Summer Sale',discount:'UP TO 50% OFF',campaignCta:'SHOP NOW'};
