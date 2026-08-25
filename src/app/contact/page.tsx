@@ -1,0 +1,5 @@
+'use client';
+import { Mail, Phone, MapPin } from 'lucide-react';
+import { SiteShell } from '../components';
+import { brand } from '../../lib-brand';
+export default function Contact(){return <SiteShell><main className="container contact-page"><div className="contact-intro"><p className="eyebrow">GET IN TOUCH</p><h1>We’re here to help.</h1><p>Questions about sizing, orders, returns or styling? Our team would love to hear from you.</p><div className="contact-info"><div><Mail/><span><b>Email</b>{brand.supportEmail}</span></div><div><Phone/><span><b>Phone</b>{brand.phone}</span></div><div><MapPin/><span><b>Studio</b>Kolhapur, Maharashtra, India</span></div></div></div><form className="contact-form" onSubmit={e=>e.preventDefault()}><div className="two"><input placeholder="Your name"/><input placeholder="Email address" type="email"/></div><input placeholder="Subject"/><textarea placeholder="How can we help?" rows={7}/><button className="btn dark">SEND MESSAGE</button></form></main></SiteShell>}
